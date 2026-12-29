@@ -1,0 +1,8 @@
+Refs,Qty,Part,Value,Tolerance,Catalog
+R1,1,Resistor,10k,,
+U1,1,DC Motor,,,
+U2,1,ESP32 DevKit V1 (30-pin),,,
+U3,1,DHT11 Temp & Humidity Sensor,,,
+U4,1,"OLED 128x64 (SSD1306, I2C)",,,
+U5,1,L293D Motor Driver IC,,,
+V1,1,Battery (5V),,,
