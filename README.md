@@ -99,7 +99,6 @@ An interactive digital reconstruction of the electronic system was developed usi
 - `hardware/` : Circuit diagrams, digital reconstruction and bill of materials
 - `matlab/` : Experimental data, MATLAB analysis and performance graphs
 - `images/` : Physical prototype photographs
-- `videos/` : Functional demonstration videos
 - `docs/` : Supporting technical documentation
 
 ## Engineering Skills Developed
@@ -114,6 +113,13 @@ An interactive digital reconstruction of the electronic system was developed usi
 - Experimental testing
 - Technical documentation
 - Hardware troubleshooting
+
+## Functional Demonstrations
+
+- Automatic fan activation at elevated temperatures
+- Automatic cooling shutoff after reaching the lower threshold
+
+[View Demonstration Videos](https://github.com/mqonzen/MQ-ThermoCore/releases/tag/v1.0.0)
 
 ## Future Improvements
 
